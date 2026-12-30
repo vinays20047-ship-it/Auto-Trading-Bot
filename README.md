@@ -133,7 +133,4 @@ def hyperparameters(self):
         {'name': 'slow_sma_period', 'type': int, 'min': 150, 'max': 210, 'default': 200},
         {'name': 'fast_sma_period', 'type': int, 'min': 20, 'max': 100, 'default': 50},
     ]
-```
-
-## Disclaimer
-This software is for educational purposes only. USE THE SOFTWARE AT **YOUR OWN RISK**. THE AUTHORS AND ALL AFFILIATES ASSUME **NO RESPONSIBILITY FOR YOUR TRADING RESULTS**. **Do not risk money that you are afraid to lose**. There might be **bugs** in the code - this software DOES NOT come with **ANY warranty**.
+``
