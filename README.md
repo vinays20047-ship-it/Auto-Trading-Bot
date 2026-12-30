@@ -1,5 +1,5 @@
 
-vini is an advanced algorithmic trading framework in Python that aims to **simplify** **researching** and defining **YOUR OWN trading strategies** for backtesting, optimizing, and live trading.
+viniATB is an advanced algorithmic trading framework in Python that aims to **simplify** **researching** and defining **YOUR OWN trading strategies** for backtesting, optimizing, and live trading.
 
 
 ## Why ViniATB?
