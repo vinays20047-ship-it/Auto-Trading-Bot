@@ -1,16 +1,9 @@
-<div align="center">
-<br>
-
-<p align="center">
-</p>
-</div>
-
 
 vini is an advanced algorithmic trading framework in Python that aims to **simplify** **researching** and defining **YOUR OWN trading strategies** for backtesting, optimizing, and live trading.
 
 
 ## Why ViniATB?
-In short, Jesse is more **accurate** than other solutions, and way more **simple**. 
+In short, vini is more **accurate** than other solutions, and way more **simple**. 
 In fact, it is so simple that in case you already know Python, you can get started today, in **matter of minutes**, instead of **weeks and months**. 
 
 ## Key Features
@@ -27,7 +20,7 @@ In fact, it is so simple that in case you already know Python, you can get start
 - 📈 **Leveraged and Short-Selling**: First-class support for leveraged trading and short-selling.
 - 🔀 **Partial Fills**: Supports entering and exiting positions in multiple orders, allowing for greater flexibility.
 - 🔔 **Advanced Alerts**: Create real-time alerts within your strategies for effective monitoring.
-- 🔌 **vini MCP**: Connect Claude, Codex, Cursor, VS Code, Zed, and other MCP-compatible AI assistants directly to your local Jesse project.
+- 🔌 **vini MCP**: Connect Claude, Codex, Cursor, VS Code, Zed, and other MCP-compatible AI assistants directly to your local vini project.
 - 🔧 **Built-in Code Editor**: Write, edit, and debug your strategies with a built-in code editor.
 - 📊 **Interactive Trading Charts**: Inspect candles, strategy indicators, horizontal levels, orders, and completed trades across backtest, paper, and live sessions.
 - 🔬 **Rule Significance Testing**: Test whether an entry rule shows genuine historical edge or could have appeared by chance.
@@ -35,7 +28,7 @@ In fact, it is so simple that in case you already know Python, you can get start
 - 🧠 **Machine Learning**: A built-in ML pipeline — gather labelled training data from backtests, train scikit-learn models (binary, multiclass, or regression), and deploy predictions directly inside your strategies.
 - 🧪 **Research API and Jupyter**: Run backtests, optimization, significance tests, Monte Carlo analysis, candle workflows, and machine learning from Python scripts or notebooks.
 - 🦀 **Rust-Powered Indicators**: Native Rust implementations make indicator-heavy strategies and large research runs substantially faster.
-- 🤖 **Reinforcement Learning — Coming Soon**: First-class reinforcement-learning workflows built on Jesse's simulation and research stack are on the way.
+- 🤖 **Reinforcement Learning — Coming Soon**: First-class reinforcement-learning workflows built on vini simulation and research stack are on the way.
 
 ## Dive Deeper into viniATB Capabilities
 
@@ -61,44 +54,34 @@ class GoldenCross(Strategy):
 ### Backtest
 Execute highly accurate and fast backtests without look-ahead bias. Utilize debugging logs, interactive charts with indicator support, and detailed performance metrics to validate your strategies thoroughly.
 
-![Backtest](https://raw.githubusercontent.com/jesse-ai/storage/refs/heads/master/backtest.gif)
-
 ### Interactive Trading Charts
 Inspect your strategy where its decisions happened. Jesse combines candlesticks, strategy-added indicators and levels, executed orders, and completed trades in synchronized interactive charts. The same charting workflow is available for backtests and for running or completed paper/live sessions.
 
-![Vini Trade Chart with completed trades and indicator panes](https://cdn.jesse.trade/images/148b8772-9356-45f6-941e-bdda119c8e7b.png)
 
 Expand a trade to inspect every execution, collapse or isolate indicator panes, follow OHLC and indicator values under the cursor, reset the view, use fullscreen mode, or export the chart as an image.
 
-![Jesse Trade Chart showing individual executions](https://cdn.jesse.trade/images/43a766d9-a9e7-47cb-b8ed-7112bdda3a13.png)
-
-[Explore Jesse's interactive charts →](https://docs.jesse.trade/docs/charts/interactive-charts)
 
 ### Live/Paper Trading
 Deploy strategies live with robust monitoring tools. Supports paper trading, multiple accounts, real-time logs & notifications (Telegram, Slack, Discord), interactive charts, spot/futures, DEX, and a built-in code editor.
 
-![Live/Paper Trading](https://raw.githubusercontent.com/jesse-ai/storage/refs/heads/master/live.gif)
 
 ### Benchmark
 Accelerate research using the benchmark feature. Run batch backtests, compare across timeframes, symbols, and strategies. Filter and sort results by key performance metrics for efficient analysis.
 
-![Benchmark](https://raw.githubusercontent.com/jesse-ai/storage/refs/heads/master/benchmark.gif)
-
 ### vini MCP: Your AI Assistant, Connected to vini
-Jesse includes a local [Model Context Protocol (MCP)](https://docs.jesse.trade/docs/mcp/) server. Connect your preferred AI assistant and let it work with Jesse's real tools and project context instead of merely guessing how your trading framework behaves.
+vini includes a local server. Connect your preferred AI assistant and let it work with vini real tools and project context instead of merely guessing how your trading framework behaves.
 
-Through Jesse MCP, an assistant can help you write and improve strategies, manage candle data, run and inspect backtests, perform rule significance tests, optimize parameters, run Monte Carlo simulations, and link you directly to the saved results in the Jesse dashboard. Your strategies and data remain under your control in your self-hosted Jesse setup.
+Through vini MCP, an assistant can help you write and improve strategies, manage candle data, run and inspect backtests, perform rule significance tests, optimize parameters, run Monte Carlo simulations, and link you directly to the saved results in the Jesse dashboard. Your strategies and data remain under your control in your self-hosted vini setup.
 
 For example, you can ask:
 
 > Check whether my new entry rule is statistically significant, backtest it, optimize the promising parameters, and run a candles-based Monte Carlo analysis before we consider paper trading.
 
-[Connect Claude, Codex, Cursor, VS Code, or Zed to Jesse →](https://docs.jesse.trade/docs/mcp/setup)
+[Connect Claude, Codex, Cursor, VS Code, or Zed to vini →]
 
 ### Rule Significance Testing
-Before spending hours building and tuning a complete strategy, test whether its entry rule has a measurable historical edge. Jesse compares the rule against a bootstrap distribution of random entries on the same market history, helping you reject noisy ideas early and focus your research on signals worth developing.
+Before spending hours building and tuning a complete strategy, test whether its entry rule has a measurable historical edge. vini compares the rule against a bootstrap distribution of random entries on the same market history, helping you reject noisy ideas early and focus your research on signals worth developing.
 
-[Learn about Rule Significance Testing →](https://docs.jesse.trade/docs/rule-significance-testing/)
 
 ### Monte Carlo Analysis
 Stress-test your strategies beyond a single historical path. Jesse's Monte Carlo mode runs hundreds of simulations using **trade-order shuffling** (tests whether trade timing drove your results) and **candles-based** (tests robustness under slightly different market conditions) methods. Use it to distinguish skill from luck, understand the range of outcomes you can realistically expect, and catch overfitting early.
@@ -125,13 +108,13 @@ def should_long(self):
 ```
 
 ### Research API and Jupyter Notebooks
-Everything does not have to happen through the dashboard. Jesse's Research API exposes candle management, backtesting, optimization, Rule Significance Testing, Monte Carlo analysis, indicators, and machine learning to ordinary Python scripts and Jupyter notebooks. Use it for reproducible experiments, custom reports, batch research, or integration with your existing data-science workflow.
+Everything does not have to happen through the dashboard. vini Research API exposes candle management, backtesting, optimization, Rule Significance Testing, Monte Carlo analysis, indicators, and machine learning to ordinary Python scripts and Jupyter notebooks. Use it for reproducible experiments, custom reports, batch research, or integration with your existing data-science workflow.
 
 ### Rust-Powered Performance
 indicators are powered by native Rust, making them significantly faster than common alternatives such as TA-Lib.
 
 ### Reinforcement Learning — Coming Soon
-We are working on first-class reinforcement-learning support built on Jesse's simulation and research stack. The goal is to make training, evaluating, and deploying reinforcement-learning agents feel as integrated as existing backtesting, optimization, Monte Carlo, and machine-learning workflows.
+We are working on first-class reinforcement-learning support built on vini simulation and research stack. The goal is to make training, evaluating, and deploying reinforcement-learning agents feel as integrated as existing backtesting, optimization, Monte Carlo, and machine-learning workflows.
 
 ### Optimize Your Strategies
 Unsure about optimal parameters? Let the optimization mode decide using simple syntax. Fine-tune any strategy parameter with the Optuna library and easy cross-validation.
